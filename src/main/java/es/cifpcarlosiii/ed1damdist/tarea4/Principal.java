@@ -1,7 +1,14 @@
 package es.cifpcarlosiii.ed1damdist.tarea4;
 
+/**
+ * Clase principal del proyecto que muestra la Herencia de la clase Animal al resto.
+ * @author virginiazornosa and Nuria.
+ */
 public class Principal {
-
+    /**
+     * Metodo principal que indica la ejecución del programa.
+     * @param args argumentos pasados por comandos
+     */
     public static void main(String[] args) {
 
 /*
